@@ -4,6 +4,12 @@
 
 [下载 Power BI 报表](Sany-Zoomlion-Financial-Benchmark-2016-2025.pbix) · [三一重工数据](data/Sanyizhonggong.xlsx) · [中联重科数据](data/Zhonglianzhongke.xlsx)
 
+## 报表预览
+
+![三一重工与中联重科经营总览，选中 2016 年，展示两家公司关键指标和十年趋势](images/report-overview.png)
+
+经营总览导出图。左侧为选中 2016 年的关键指标，右侧图表展示 2016–2025 年的变化。
+
 ## 从 2025 年开始看
 
 报表保存时各页选中 2016 年。打开后，在页面上方的「对比年度」切片器选 2025 年，查看当年卡片和结构图。趋势图用于回看十年变化。
